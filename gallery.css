@@ -1,0 +1,356 @@
+@media (max-width: 768px) {
+    nav{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background: var(--white);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 15px;
+        z-index: 1000;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    nav .home-btn{
+        font-size: 0.95rem;
+        text-decoration: none;
+        padding: 5px 12px;
+        white-space: nowrap;
+    }
+
+    nav .logo img{
+        width: 70px;
+        height: auto;
+    }
+
+    .nav-seperator{
+        height: 100px;
+    }
+
+    .product-card{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .product-images{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .product-images img{
+        width: 90%;
+        max-width: 350px;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    table{
+        width: 95%;
+        font-size: 0.9rem;
+        margin: 10px auto;
+    }
+
+    h2{
+        font-size: 1.4rem;
+    }
+
+    p{
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+
+    footer{
+        text-align: center;
+        font-size: 0.9rem;
+        padding: 10px 0;
+    }
+
+
+}
+
+:root{
+    --lightblue: #50c8f0;
+    --white: #f7f9f9;
+    --purple: #6d3e98;
+    --darkblue: #1e1e50;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background-image: url("images/color-01.jpg");
+    background-repeat: repeat;
+    background-size: auto;
+    position: relative;
+    color: var(--darkblue);
+}
+
+body::before{
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 250, 250, 0.6);
+    z-index: -1;
+}
+
+#preloader{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.loader{
+    border: 6px solid transparent;
+    border-top: 6px solid var(--purple);
+    border-right: 6px solid var(--purple);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin{
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+nav{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--darkblue);
+    padding: 10px 50px;
+    margin-bottom: 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.logo{
+    height: 50px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a{
+    color: var(--darkblue);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover{
+    color: var(--lightblue);
+}
+
+.nav-separator{
+    height: 100px;
+}
+
+
+/* Layout for first product */
+.product-1{
+    padding: 40px;
+    margin: 40px auto;
+    width: 80%;
+    text-align: center;
+}
+
+.product-1 h2{
+    margin-bottom: 10px;
+    color: var(--purple);
+}
+
+.product-1 p{
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.product-images{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.product-images img{
+    width: 45%;
+    height: auto;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.product-images img:hover{
+    transform: scale(1.1);
+}
+
+/* Layout for second product */
+.product{
+    padding: 40px;
+    margin: 40px auto;
+    width: 85%;
+}
+
+.product-card{
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.product-text{
+    flex: 1 1 60%;
+    text-align: center;
+}
+
+.product-text h2{
+    color: var(--purple);
+    text-align: center;
+}
+
+.product-text p{
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.product-images{
+    flex: 1 1 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-images img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+/* Table */
+table{
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 15px;
+}
+
+th, td{
+    border: 1px solid var(--darkblue);
+    padding: 10px 12px;
+    text-align: center;
+}
+
+th{
+    background-color: var(--lightblue);
+}
+
+.tooltip{
+    border-bottom: 1px solid var(--darkblue);
+    position: relative;
+    cursor: pointer;
+}
+
+.tooltip .tooltiptext{
+    visibility: hidden;
+    width: 180px;
+    background-color: var(--purple);
+    color: var(--white);
+    text-align: center;
+    padding: 8px;
+    border-radius: 6px;
+    position: absolute;
+    z-index: 1;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.tooltip:hover{
+    background-color: var(--white);
+    color: var(--purple);
+}
+
+.tooltip:hover .tooltiptext{
+    visibility: visible;
+    opacity: 1;
+}
+
+.site-footer{
+    text-align: center;
+    padding: 20px 0;
+    font-style: italic;
+    font-size: 0.95rem;
+    margin-top: 40px;
+}
+
+.lightbox{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(5px);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.lightbox img{
+    display: none;
+    max-width: 90%;
+    max-height: 90%;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.lightbox.active{
+    display: flex;
+}
+
+.lightbox.active img{
+    display:block;
+}

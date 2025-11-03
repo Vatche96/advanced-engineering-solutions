@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset = "UTF-8">
+        <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
+        <title>Gallery</title>
+        <link rel = "stylesheet" href = "gallery.css">
+        <!-- Google fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        <!--Logo-->
+        <link rel="icon" href = "images/a-logo.png" type ="image/png">
+    </head>
+    <body>
+        <div id = "preloader">
+            <div class = "loader"></div>
+        </div>
+        <nav>
+            <a href = "about.html" class = "home-btn">Back to Home</a>
+            <div class = "logo">
+                <img src = "images/a-logo.png" alt = "Company logo" width = "100">
+            </div>
+        </nav>
+        <div class = "nav-seperator"></div>
+        <section class="product-1">
+            <h2>500mm Bolted Manhole</h2>
+            <p>The manhole features an industry-standard 24-hole bolt pattern for M10 bolts. The cover can optionally be equipped with the provisions shown in the picture, including a threaded vapor recovery vent, an overfill protection sensor, and a dip tube.</p>
+            
+            <div class="product-images">
+              <img class="man1" src="images/manhole1.png" alt="Manhole image 1">
+              <img class="man2" src="images/manhole2.png" alt="Manhole image 2">
+            </div>
+          </section>
+          
+          
+          
+          <section class="product">
+            <div class="product-card">
+              <div class="product-text">
+                <h2>Pressure Relief Valve</h2>
+                <p>
+                  The emergency pressure relief valve automatically opens to release excess
+                  pressure inside the tank compartment and closes again once normal pressure
+                  is restored. The product is engineered and manufactured with considerations
+                  of ADR standards.
+                </p>
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Pressure (kPa)</th>
+                      <th>Positive Pressure</th>
+                      <th>Vacuum Relief</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Minimum</td>
+                      <td>6</td>
+                      <td>-2</td>
+                    </tr>
+                    <tr>
+                      <td>Maximum</td>
+                      <td>12</td>
+                      <td>-4</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="product-images">
+                <img src="images/pressure.png" alt="Pressure Relief Valve">
+              </div>
+            </div>
+          </section>
+          
+          <section class="product">
+            <div class="product-card">
+              <div class="product-text">
+                <h2>Variants and Materials</h2>
+                <table class="variants-table">
+                  <thead>
+                    <tr>
+                      <th>Variants</th>
+                      <th>Lid</th>
+                      <th>Cover</th>
+                      <th>Collar</th>
+                      <th>Pins</th>
+                      <th>Latch & Strongback</th>
+                      <th>Gaskets</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>MH5056CS</td>
+                      <td class="tooltip">Aluminum*<span class="tooltiptext">High pressure die-cast aluminum</span></td>
+                      <td class="tooltip">Zinc Plated Steel*<span class="tooltiptext">Alkaline non-cyanide zinc plated steel</span></td>
+                      <td>Carbon Steel</td>
+                      <td>Stainless 302</td>
+                      <td class="tooltip">Zinc Plated Steel*<span class="tooltiptext">Alkaline non-cyanide zinc plated steel</span></td>
+                      <td class="tooltip">NBR*<span class="tooltiptext">Oil-resistant nitrile butadiene rubber</span></td>
+                    </tr>
+                    <tr>
+                      <td>MH5056AL</td>
+                      <td class="tooltip">Aluminum*<span class="tooltiptext">High pressure die-cast aluminum</span></td>
+                      <td>Aluminum 5083-H111</td>
+                      <td>Aluminum</td>
+                      <td>Stainless 302</td>
+                      <td class="tooltip">Zinc Plated Steel*<span class="tooltiptext">Alkaline non-cyanide zinc plated steel</span></td>
+                      <td class="tooltip">NBR*<span class="tooltiptext">Oil-resistant nitrile butadiene rubber</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+          <footer class = "site-footer">
+            <p><em>Engineered and Manufactured in Lebanon</em></p>
+          </footer>
+          <div id = "lightbox" class = "lightbox">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Expanded view">
+
+          </div>
+        <script src = "gallery.js"></script>
+    </body>      
+</html>          

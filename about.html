@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset = "UTF-8">
+        <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
+        <title>Advanced Engineering Solutions</title>
+        <link rel = "stylesheet" href = "about.css">
+        <meta name = "description" content = "Advanced Engineering Solutions specializes in high-quality industrial aluminum products...">
+        <meta name = "keywords" content = "aluminum, industrial, safety valves, pressure relief, ADR standards">
+        <!-- Google fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        <!--Logo-->
+       <link rel="icon" href = "images/a-logo.png" type ="image/png">
+    </head>
+    <body>
+        <div id = "preloader">
+            <div class = "loader"></div>
+        </div>
+        <header>
+            <nav>
+                <ul>
+                  <li><a href="#home">Home</a></li>
+                  <li><a href="#products">Products</a></li>
+                  <li><a href="#contact">Contact</a></li>
+                </ul>
+                <img class = "logo" src = "images/a-logo.png" alt = "Company logo" width = "100">
+              </nav>
+        </header>
+        <div class = "nav-spacer"></div>
+        <section id = "home" class = "content-box">
+            <h1>Welcome</h1>
+            <p>to Advanced Engineering Solutions, where quality meets precision. We specialize in the design and manufacture of premium aluminum windows and doors that combine durability, elegance, and energy efficiency.</p>
+            <p>Whether you're building a new home or upgrading your space, our products are crafted to enhance comfort, security, and modern style.</p>
+            <p>At Advanced Engineering Solutions, every frame we build reflects our commitment to excellence - built to last, designed to impress, and tailored to your needs.</p>
+        </section>
+        <section id = "products" class = "content-box">
+            <h2>What we offer</h2>
+            <p>At Advanced Engineering Solutions, we offer a wide range of high-quality aluminum solutions designed to suit every style and need.</p>
+            <p>Our products include custom-made windows, doors, sliding systems, curtain walls, and glass facades - all engineered for strength, durability, and sleek modern design.</p>
+            <p>We provide full-service solutions, from precise measurement and fabrication to professional installation and after-sales support.</p>
+            <p>Whether for residential, commercial, or industrial projects, we deliver aluminum systems that combine functionality, beauty, and long-lasting performance.</p>
+            <button onclick="location.href='gallery.html'" class = "gallery-button">View Our Gallery</button>
+        </section>
+        <section id = "contact" class = "content-box">
+            <div class = "map">
+                <h2>Here's where to find us</h2>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d359528.59110442776!2d35.46773165253865!3d34.016816519988936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sadvanced%20engineering%20solutions%20batroun!5e0!3m2!1sen!2slb!4v1760985604204!5m2!1sen!2slb" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <div class = "contact-card">
+                <h3>Advanced Engineering Solutions</h3>
+                <p>Batroun, Lebanon</p>
+                <p>+961 70 123 456</p>
+                <a id = "contact-link" href = "#">Email Us</a>
+            </div>
+        </section>
+        <div id = "emailModal" class = "modal">
+            <div class = "modal-content">
+            <span class = "close">&times;</span>
+            <h2>Send Us an Email</h2>
+            <form action = "mailto:info@advnacedsolutions.com" method = "post" enctype = "text/plain">
+                <label for = "name">Name:</label>
+                <input type = "text" id = "name" name = "name" required>
+
+                <label for = "email">Your Email:</label>
+                <input type = "email" id = "email" name = "email" required>
+
+                <label for = "message">Message:</label>
+                <textarea id = "message" name = "message" rows = "5" required></textarea>
+
+                <button type = "submit">Send</button>
+            </form>
+            </div>
+        </div>
+        <script src = "about.js"></script>
+    </body>
+</html>
